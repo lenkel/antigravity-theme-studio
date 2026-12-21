@@ -21,6 +21,14 @@
 
 基于 **MCP Apps** 架构（`@modelcontextprotocol/ext-apps`），Theme Studio 可从 Antigravity 左侧 **Sidebar（侧边栏）** 或右侧边栏 **`+`** 菜单一键打开，提供高保真的首页与对话界面实时预览，并将经过严格校验的主题方案直接写入插件目录。
 
+## 效果预览
+
+| 深色模式 · 夏夜微光（首页预览与壁纸滤镜） | 深色模式 · 对话预览与 WCAG AA 实时对比度体检 |
+| :---: | :---: |
+| ![夏夜微光首页与壁纸滤镜](docs/images/studio-firefly-home.png) | ![夏夜微光对话预览与 WCAG AA 审计](docs/images/studio-firefly-chat-palette.png) |
+| **浅色模式 · 晴空溪畔（首页预览与 6 种纯 SVG/CSS 光效）** | **浅色模式 · 对话预览与 18 项 Prism 代码语法高亮** |
+| ![晴空溪畔首页与 6 种光影特效](docs/images/studio-clear-stream-home-effects.png) | ![晴空溪畔对话预览与代码高亮](docs/images/studio-clear-stream-chat-syntax.png) |
+
 ## 核心特性
 
 - **零 Token 消耗的 MCP App 界面**：主题列表加载、编辑、保存、复制、重置内置主题以及 JSON 导入导出全部通过仅限 App 调用的 MCP 工具（`visibility: ["app"]`）在界面与本地 Node.js 服务之间直接通信，完全不触发大模型调用。
@@ -249,8 +257,6 @@ pnpm install:plugin
 
 ## 开源协议
 
-本项目基于 **[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](LICENSE)** 开源 &copy; 2026 [lenkel](https://github.com/lenkel)。
+本项目基于 **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** 开源 &copy; 2026 [lenkel](https://github.com/lenkel)。
 
-- **署名（BY）**：使用或二次分发时须给出恰当署名、提供协议链接并说明是否作过修改。
-- **非商业性使用（NC）**：不得将本项目用于商业目的。
-- **相同方式共享（SA）**：如果对本项目进行修改、转换或二次创作，必须以相同协议分发您的作品。
+您可以依据 GPL-3.0 协议自由使用、学习、分享与修改本项目；若对外分发修改版本或衍生作品，须同样采用 GPL-3.0 协议并公开对应源代码。

@@ -21,6 +21,14 @@
 
 Powered by the **MCP Apps** architecture (`@modelcontextprotocol/ext-apps`), Theme Studio opens natively from Antigravity's left **Sidebar** or side-pane **`+`** menu, renders a live high-fidelity Home & Chat preview, and persists validated theme presets directly into your plugin directory.
 
+## Screenshots
+
+| Dark Mode · Firefly Night (Home & Wallpaper Filters) | Dark Mode · Chat Preview & WCAG AA Contrast Audit |
+| :---: | :---: |
+| ![Firefly Night Home & Wallpaper Filters](docs/images/studio-firefly-home.png) | ![Firefly Night Chat & WCAG AA Audit](docs/images/studio-firefly-chat-palette.png) |
+| **Light Mode · Clear Stream (Home & 6 SVG/CSS Light Effects)** | **Light Mode · Chat Preview & 18 Prism Syntax Tokens** |
+| ![Clear Stream Home & 6 Light Effects](docs/images/studio-clear-stream-home-effects.png) | ![Clear Stream Chat & Syntax Highlighting](docs/images/studio-clear-stream-chat-syntax.png) |
+
 ## Key Features
 
 - **Zero-Token MCP App UI**: All theme listing, editing, saving, duplicating, resetting, and JSON import/export operations run through app-only MCP tools (`visibility: ["app"]`) directly between the UI and the local Node.js server — zero model calls, zero token cost.
@@ -249,8 +257,6 @@ Contributions, bug reports, and new SVG ambient effects or eye-care palettes are
 
 ## License
 
-This project is licensed under the **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE)** license &copy; 2026 [lenkel](https://github.com/lenkel).
+This project is licensed under the **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** &copy; 2026 [lenkel](https://github.com/lenkel).
 
-- **Attribution (BY)**: You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-- **NonCommercial (NC)**: You may not use the material for commercial purposes.
-- **ShareAlike (SA)**: If you remix, transform, or build upon the material, you must distribute your contributions under the same license.
+You are free to use, study, share, and modify this software under the terms of the GPL-3.0, provided that any distributed modifications or derivative works are also licensed under GPL-3.0 with source code made available.

@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Open-source Antigravity Theme & Wallpaper Studio plugin with zero-token MCP App UI, WCAG AA eye-care palettes, and pure SVG/CSS light animations.",
   "author": "lenkel",
-  "license": "CC-BY-NC-SA-4.0",
+  "license": "GPL-3.0",
   "homepage": "https://github.com/lenkel/antigravity-theme-studio",
   "repository": {
     "type": "git",
